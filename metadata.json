@@ -1,0 +1,6 @@
+{
+  "name": "Quadrex",
+  "description": "Plataforma de troca e compra de quadros e obras de arte com design Glassmorphism",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
